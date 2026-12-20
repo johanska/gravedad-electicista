@@ -10,7 +10,7 @@ Investigo bajo qué condiciones una región ordenada de un campo puede seguir ex
 
 ## Modelo
 
-En unidades normalizadas estudio la ecuación convencional
+En unidades normalizadas estudio la ecuación de Allen–Cahn
 `∂t ψ = D Δψ + ψ − ψ³` con D positivo, en una caja periódica. Preparo un perfil inicial suave de fase positiva incrustado en un fondo negativo y evoluciono sin fuente. El código usa diferencias centradas y Euler explícito. Mido anchura o área positiva, valor central y energía discreta.
 
 La energía convencional asociada al campo (en estas unidades) es
@@ -68,7 +68,16 @@ Incluyo el CSV y las trayectorias de referencia de la malla de 81 puntos por eje
 
 ## Alcance
 
-Divulgo únicamente este problema autocontenido. El código de investigación original, los modelos ampliados y otros desarrollos se mantienen separados. Preparé este ejemplo con asistencia de IA y lo comprobé mediante pruebas locales. No dispone de revisión por pares ni de validación externa.
+Divulgo únicamente este problema autocontenido. El código de investigación original, los modelos ampliados y otros desarrollos se mantienen separados. Comprobé este ejemplo mediante pruebas locales. No dispone de revisión por pares ni de validación externa.
+
+## Trabajo previo
+
+- S. M. Allen y J. W. Cahn (1979), [A microscopic theory for antiphase boundary motion and its application to antiphase domain coarsening](https://doi.org/10.1016/0001-6160(79)90196-2).
+- J. Carr y R. L. Pego (1989), [Metastable patterns in solutions of uₜ = ε²uₓₓ − f(u)](https://doi.org/10.1002/cpa.3160420502).
+
+La contracción de interfaces curvas y la evolución muy lenta de interfaces 1D son fenómenos conocidos. Mi comparación de resolución finita no prueba estabilidad asintótica ni constituye por sí misma una nueva teoría gravitatoria.
+
+[Criterios de investigación y uso de herramientas](https://johanska.github.io/metodo.html).
 
 ## Contacto
 
